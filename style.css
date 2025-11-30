@@ -1,0 +1,159 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #E8F0FF;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background-color: #1E3A8A;
+  padding: 1.3em 0;
+  text-align: center;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+header img {
+  width: 55px;
+  height: 55px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+/* NAV */
+nav ul { list-style: none; }
+
+nav ul li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  transition: 0.2s;
+}
+
+nav a:hover { opacity: 0.75; }
+
+/* MAIN */
+main {
+  max-width: 1100px;
+  margin: 2em auto;
+  background: white;
+  padding: 2.3em;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+/* HEADINGS */
+h2 {
+  color: #1E3A8A;
+  margin-bottom: 1em;
+}
+
+/* BUTTON */
+.btn {
+  background-color: #1E3A8A;
+  color: white;
+  padding: 12px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #152b68;
+}
+
+/* STAFF CARDS */
+.staff {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5em;
+}
+
+.card {
+  background: #ffffff;
+  padding: 1.5em;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 1em;
+}
+
+/* SERVICES */
+.service {
+  display: flex;
+  gap: 1.5em;
+  margin-bottom: 2.5em;
+}
+
+.service img {
+  width: 300px;
+  border-radius: 12px;
+}
+
+/* FORM */
+form { display: grid; gap: 1.2em; }
+
+label { font-weight: bold; }
+
+input, select, textarea {
+  padding: 10px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+textarea { resize: vertical; }
+
+.error { color: red; display: none; }
+
+.success-message {
+  color: green;
+  font-weight: bold;
+  display: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1.5em;
+  background-color: #DCE6FF;
+  margin-top: 2em;
+  border-top: 2px solid #1E3A8A;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  nav ul li { display: block; margin: 8px 0; }
+  .service { flex-direction: column; text-align: center; }
+  .service img { width: 100%; }
+}
+
+@media (min-width: 601px) and (max-width: 999px) {
+  .service { flex-direction: column; text-align: center; }
+  .service img { width: 80%; }
+}
+.article-block {
+  padding: 1em;
+  background: #f7f9ff;
+  border-radius: 8px;
+  margin-bottom: 2em;
+}

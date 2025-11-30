@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Booking | 100SMILES Dental Care</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+  <img src="images/logo.png" alt="100SMILES Dental Care Logo">
+  <h1>100SMILES Dental Care</h1>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="booking.html">Online Booking</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<h2>Online Booking Form</h2>
+
+<p>
+  Book your appointment easily with our <strong>Online Booking System</strong>.  
+  Enjoy <strong>25% off</strong> your next visit when booking online.
+</p>
+
+<form id="bookingForm">
+
+  <div>
+    <label for="name">Full Name *</label>
+    <input id="name" name="name" type="text">
+    <span class="error" id="nameError">Please enter your name.</span>
+  </div>
+
+  <div>
+    <label for="email">Email *</label>
+    <input id="email" name="email" type="email">
+    <span class="error" id="emailError">Please enter a valid email.</span>
+  </div>
+
+  <div>
+    <label for="phone">Phone *</label>
+    <input id="phone" name="phone" type="tel">
+    <span class="error" id="phoneError">Enter a valid phone number.</span>
+  </div>
+
+  <div>
+    <label for="service">Service *</label>
+    <select id="service" name="service">
+      <option value="">-- Select --</option>
+      <option value="General Check-Up">General Check-Up</option>
+      <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+      <option value="Dental Implants">Dental Implants</option>
+      <option value="Orthodontics">Orthodontics / Braces</option>
+      <option value="Whitening">Teeth Whitening</option>
+      <option value="Emergency Appointment">Emergency Appointment</option>
+    </select>
+    <span class="error" id="serviceError">Choose a service.</span>
+  </div>
+
+  <div>
+    <label for="date">Preferred Date *</label>
+    <input id="date" name="date" type="date">
+    <span class="error" id="dateError">Select a date.</span>
+  </div>
+
+  <div>
+    <label for="time">Preferred Time *</label>
+    <input id="time" name="time" type="time">
+    <span class="error" id="timeError">Select a time.</span>
+  </div>
+
+  <div>
+    <label>Are you a new or returning patient? *</label><br>
+    <input name="patientType" type="radio" value="New"> New
+    <input name="patientType" type="radio" value="Returning"> Returning
+    <br>
+    <span class="error" id="patientTypeError">Select one.</span>
+  </div>
+
+  <div>
+    <input id="consent" name="consent" type="checkbox">
+    <label for="consent">I confirm the information is correct *</label>
+    <span class="error" id="consentError">You must agree.</span>
+  </div>
+
+  <div>
+    <label for="notes">Additional Notes</label>
+    <textarea id="notes" name="notes" rows="4"></textarea>
+  </div>
+
+  <button type="submit" class="btn">Submit Booking</button>
+
+  <p class="success-message" id="successMessage">Your booking has been submitted successfully.</p>
+
+</form>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 100SMILES Dental Care</p>
+</footer>
+
+</body>
+</html>
